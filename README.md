@@ -96,6 +96,16 @@
 
 ## 🚀 Getting Started
 
+### Production Deployment Environment Variables
+
+For a split Vercel/Render deployment, set these variables in the respective dashboards:
+
+- **Vercel (frontend):** `VITE_API_URL` = your Render backend URL ending in `/api` (for example, `https://<your-render-service>.onrender.com/api`).
+- **Render (backend):** `CLIENT_URL` = the exact Vercel frontend origin (for example, `https://webdev-3-casptone-assigment-gll7.vercel.app`).
+- **Render (backend):** Set `MONGODB_URI` to your MongoDB Atlas connection string and `JWT_SECRET` to a secure secret.
+
+Redeploy the frontend after changing `VITE_API_URL` because Vite embeds it at build time. Confirm the backend is healthy at `<your-render-service-url>/api/health`.
+
 ### 1. Prerequisites
 - **Node.js** (v18 or higher)
 - **MongoDB** (Local MongoDB on `mongodb://127.0.0.1:27017` or free [MongoDB Atlas](https://www.mongodb.com/atlas) URI)

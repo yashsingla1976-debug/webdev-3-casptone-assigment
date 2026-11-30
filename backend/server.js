@@ -26,7 +26,9 @@ const server = http.createServer(app);
 const allowedOrigins = [
   process.env.CLIENT_URL,
   'https://webdev-3-casptone-assigment.vercel.app',
+  'https://webdev-3-casptone-assigment-gll7.vercel.app',
   'http://localhost:5173',
+  /^https:\/\/.*\.devtunnels\.ms$/,
 ].filter(Boolean);
 
 // Initialize Socket.io with CORS
